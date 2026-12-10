@@ -1,9 +1,8 @@
-#!/usr/bin/env bash
-set -e
-
+#!/bin/bash
 sudo apt-get update
-sudo apt-get install -y sl
+sudo apt-get install sl
+echo "export PATH=\$PATH:/usr/games" >> ~/.bashrc
 
-if ! grep -qxF 'export PATH="$PATH:/usr/games"' "$HOME/.bashrc"; then
-  printf '\nexport PATH="$PATH:/usr/games"\n' >> "$HOME/.bashrc"
-fi
+
+
+
